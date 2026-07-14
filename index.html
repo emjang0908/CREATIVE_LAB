@@ -68,8 +68,58 @@
     <div class="section__divider"></div>
   </div>
   <div class="about__grid fade-in">
-    <div class="about__portrait">
-      <span class="about__portrait-placeholder">프로필 이미지</span>
+    <div class="about__portrait-wrap">
+      <div class="about__portrait">
+        <img src="장은미_반명함.jpg" alt="장은미 (Mary Jang) 프로필 사진" class="about__portrait-img">
+      </div>
+
+      <div class="decor decor--flower1" aria-hidden="true">
+        <svg viewBox="0 0 60 60" width="46" height="46">
+          <g transform="translate(30,30)">
+            <ellipse rx="10" ry="16" fill="#f2b4c0" transform="rotate(0)   translate(0,-14)"/>
+            <ellipse rx="10" ry="16" fill="#f2b4c0" transform="rotate(72)  translate(0,-14)"/>
+            <ellipse rx="10" ry="16" fill="#f2b4c0" transform="rotate(144) translate(0,-14)"/>
+            <ellipse rx="10" ry="16" fill="#f2b4c0" transform="rotate(216) translate(0,-14)"/>
+            <ellipse rx="10" ry="16" fill="#f2b4c0" transform="rotate(288) translate(0,-14)"/>
+            <circle r="8" fill="#b8963e"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="decor decor--flower2" aria-hidden="true">
+        <svg viewBox="0 0 60 60" width="34" height="34">
+          <g transform="translate(30,30)">
+            <ellipse rx="8" ry="13" fill="#d4e6f1" transform="rotate(0)   translate(0,-11)"/>
+            <ellipse rx="8" ry="13" fill="#d4e6f1" transform="rotate(72)  translate(0,-11)"/>
+            <ellipse rx="8" ry="13" fill="#d4e6f1" transform="rotate(144) translate(0,-11)"/>
+            <ellipse rx="8" ry="13" fill="#d4e6f1" transform="rotate(216) translate(0,-11)"/>
+            <ellipse rx="8" ry="13" fill="#d4e6f1" transform="rotate(288) translate(0,-11)"/>
+            <circle r="6" fill="#2874a6"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="decor decor--butterfly1" aria-hidden="true">
+        <svg viewBox="0 0 60 44" width="40" height="30">
+          <line x1="30" y1="10" x2="30" y2="34" stroke="#4a5068" stroke-width="1.4"/>
+          <path d="M30 14 C14 2, 2 8, 8 20 C12 26, 22 22, 30 16 Z" fill="#f2b4c0"/>
+          <path d="M30 14 C46 2, 58 8, 52 20 C48 26, 38 22, 30 16 Z" fill="#f2b4c0"/>
+          <path d="M30 20 C18 16, 8 22, 12 30 C16 36, 24 32, 30 24 Z" fill="#e08b9c"/>
+          <path d="M30 20 C42 16, 52 22, 48 30 C44 36, 36 32, 30 24 Z" fill="#e08b9c"/>
+          <ellipse cx="30" cy="18" rx="2.2" ry="6" fill="#3a2a30"/>
+        </svg>
+      </div>
+
+      <div class="decor decor--butterfly2" aria-hidden="true">
+        <svg viewBox="0 0 60 44" width="30" height="22">
+          <line x1="30" y1="10" x2="30" y2="34" stroke="#4a5068" stroke-width="1.4"/>
+          <path d="M30 14 C14 2, 2 8, 8 20 C12 26, 22 22, 30 16 Z" fill="#d4e6f1"/>
+          <path d="M30 14 C46 2, 58 8, 52 20 C48 26, 38 22, 30 16 Z" fill="#d4e6f1"/>
+          <path d="M30 20 C18 16, 8 22, 12 30 C16 36, 24 32, 30 24 Z" fill="#b8963e"/>
+          <path d="M30 20 C42 16, 52 22, 48 30 C44 36, 36 32, 30 24 Z" fill="#b8963e"/>
+          <ellipse cx="30" cy="18" rx="2" ry="5" fill="#3a2a30"/>
+        </svg>
+      </div>
     </div>
     <div class="about__text">
       <h3>장은미 (Mary Jang)</h3>
@@ -160,31 +210,31 @@
 
 <!-- Contact -->
 <section class="section" id="contact">
-  <div class="section__header fade-in">
-    <span class="label">Contact</span>
-    <h2 class="section__title">연락처</h2>
-    <div class="section__divider"></div>
-  </div>
-  <div class="contact__grid fade-in">
-    <div class="contact__item">
-      <div class="contact__item-icon">✉</div>
-      <h4>Email</h4>
-      <p><a href="mailto:your-email@ssu.ac.kr">your-email@ssu.ac.kr</a></p>
-    </div>
-    <div class="contact__item">
-      <div class="contact__item-icon">⌖</div>
-      <h4>Office</h4>
-      <p>숭실대학교<br>베어드학부대학</p>
-    </div>
-    <div class="contact__item">
-      <div class="contact__item-icon">🔗</div>
-      <h4>Links</h4>
-      <p>
-        <a href="#">Google Scholar</a><br>
-        <a href="#">ResearchGate</a>
-      </p>
-    </div>
-  </div>
+  <!-- 바이브 카페 주문서 시작: CSS 없이 순수 HTML 태그로만 구성 -->
+  <h2>강의 문의는 아래로</h2>
+  <form>
+    <!-- 이름 입력칸: label로 연결된 한 줄 텍스트 입력, 필수 입력(required) -->
+    <label for="order-name">이름</label>
+    <input type="text" id="order-name" name="name" placeholder="이름을 입력해주세요" required>
+    <br>
+
+    <!-- 전화번호 입력칸: label로 연결된 한 줄 텍스트 입력 -->
+    <label for="order-phone">전화번호</label>
+    <input type="tel" id="order-phone" name="phone" placeholder="010-1234-5678">
+    <br>
+
+    <!-- 요청사항 입력칸: textarea로 여러 줄 입력 가능 -->
+    <label for="order-request">요청사항</label>
+    <br>
+    <textarea id="order-request" name="request" rows="4" placeholder="예: 얼음 적게 넣어주세요"></textarea>
+    <br>
+
+    <!-- 주문하기 버튼: type="submit"으로 폼 제출 역할 -->
+    <button type="submit">주문하기</button>
+    <!-- 다시 작성 버튼: type="reset"으로 입력값 전체 초기화 역할 -->
+    <button type="reset">다시 작성</button>
+  </form>
+  <!-- 바이브 카페 주문서 끝 -->
 </section>
 
 <!-- Footer -->
